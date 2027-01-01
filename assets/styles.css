@@ -167,3 +167,28 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 @media(max-width:850px){.pdf-catalog .tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.pdf-catalog{margin-top:32px;padding-top:26px}.pdf-catalog .tool-grid{grid-template-columns:1fr}.btn,.hero-start{width:100%;min-height:48px}.hero-actions{align-items:stretch}.home-hero h1{font-size:2.45rem!important}.studio-stage-head{align-items:flex-start}.studio-format-badge{white-space:normal;text-align:right}.studio-privacy{gap:8px}.studio .studio-queue li{flex-wrap:wrap}.studio .queue-buttons{margin-left:auto}.studio-eraser input{height:44px}}
 .brand{min-height:44px}.hub-sections{display:flex;gap:9px;margin:0 0 24px;padding-bottom:22px;border-bottom:1px solid #dce5d9}.hub-sections a{min-height:44px;padding:10px 18px;background:white;border:1px solid #c8d9cd;border-radius:7px;color:#355d45;text-decoration:none;font-size:.83rem;font-weight:550}.hub-sections a:hover{background:#edf5eb}.pdf-catalog+.more-tools{margin-top:35px}
+
+/* Toolmova pro polish 2027-01-01 */
+:root{--accent:#0a7d6e;--accent-hover:#065f53;--ink:#12222e;--radius:10px}
+body{background:linear-gradient(180deg,#f2f7f5 0,#fafaf8 340px)}
+.site-header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line),0 8px 24px rgba(18,34,46,.06)}
+.brand img{border-radius:9px;box-shadow:0 4px 14px rgba(10,125,110,.25)}
+h1{letter-spacing:-.04em}
+.page-intro p,.hero-intro{font-size:1.06rem;color:var(--muted)}
+.trust-strip li{background:#e6f4f0;border:1px solid #cfe8df;border-radius:999px;padding:4px 12px;font-weight:600}
+.tool-card,.locale-pick,.workspace-board{border-radius:14px;box-shadow:0 2px 6px rgba(18,34,46,.05),0 14px 34px rgba(18,34,46,.07);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.tool-card:hover,.locale-pick:hover{transform:translateY(-3px);box-shadow:0 6px 14px rgba(18,34,46,.08),0 22px 44px rgba(18,34,46,.12);border-color:#bfe0d5}
+.tool-card svg{color:var(--accent)}
+.btn,.hero-start{border-radius:10px}
+.btn-primary,.hero-start{background:linear-gradient(135deg,#0d9488,#0a7d6e 55%,#065f53);color:#fff;box-shadow:0 10px 24px rgba(10,125,110,.28)}
+.btn-primary:hover,.hero-start:hover{filter:brightness(1.06)}
+.drop-zone{border-radius:14px;border-style:dashed}
+.preset{border-radius:999px}
+.preset[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.related-links a{border-radius:999px;transition:background .15s ease,border-color .15s ease}
+.related-links a:hover{background:#e6f4f0;border-color:#bfe0d5}
+.editorial section,.faq details{border-radius:12px}
+.faq summary{font-weight:650}
+.home-hero{background:radial-gradient(720px 360px at 18% -60px,rgba(13,148,136,.16),transparent 65%),radial-gradient(560px 300px at 92% 0,rgba(56,132,199,.13),transparent 60%);border-radius:20px}
+.site-footer{border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){.tool-card,.locale-pick{transition:none}.tool-card:hover,.locale-pick:hover{transform:none}}

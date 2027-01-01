@@ -44,3 +44,6 @@
 ## Limitations
 
 JPG compression is lossy. Size limits are verified against actual output bytes. No promise of upload acceptance or official photo compliance.
+- [Compress PNG to 100 KB](https://toolmova.com/en/image-tools/compress-png-to-100kb/)
+- [Kompres PNG 100 KB](https://toolmova.com/id/alat-gambar/kompres-png-100-kb/)
+- [Ukuran pas foto 3×4](https://toolmova.com/id/panduan/ukuran-pas-foto-3x4/)
